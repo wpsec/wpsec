@@ -1,8 +1,8 @@
 # HELLO
 
 <p align="center">
-  <img src="https://github-readme-stats-ouuan.vercel.app/api?username=wpsec&show_icons=true" alt="GitHub 数据" height="165" />
-  <img src="https://github-readme-stats-ouuan.vercel.app/api/top-langs/?username=wpsec&layout=compact" alt="常用语言" height="165" />
+  <img src="https://github-stats-extended.vercel.app/api?username=wpsec&show_icons=true" alt="GitHub 数据" height="165" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=wpsec&layout=compact" alt="常用语言" height="165" />
 </p>
 
 <p align="center">
